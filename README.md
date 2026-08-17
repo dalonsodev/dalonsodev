@@ -35,4 +35,4 @@ Tailwind CSS         ·  Vitest          ·  Vite 7
 Remote frontend contractor. US startups preferred. Async-first.
 CET/UTC+2 — substantial overlap with US East Coast.
 
-→ [LinkedIn](https://linkedin.com/in/dalonsodev)
+→ [linkedin.com/in/dalonsodev](https://linkedin.com/in/dalonsodev) · [dalon.so](https://dalon.so)
