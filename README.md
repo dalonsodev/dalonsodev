@@ -1,6 +1,6 @@
 ## David Alonso
 
-Frontend Engineer. React · TypeScript · GraphQL · DeFi.
+Frontend Engineer — React · TypeScript · Product Systems
 
 Some engineers need a product spec, a tech lead, and three standups a week to ship a feature. 
 
@@ -16,7 +16,7 @@ Built from the whitepaper, not the SDK. Concentrated liquidity formulas in √pr
 
 **[SipMatch](https://sipmatch.netlify.app)** — Cocktail recommendation engine
 
-Built from 11 years of bar management at Michelin-level groups. Three questions, 1–5 curated results. Discriminated union types, locale-agnostic engine, 6 single-responsibility hooks refactored from a 200-line monolith. WCAG 2.1 AA. Bilingual ES/EN.
+Built from 11 years of bar management at Michelin-level groups. Three questions, 1–3 curated results. Discriminated union types, locale-agnostic engine, 6 single-responsibility hooks refactored from a 200-line monolith. WCAG 2.1 AA. Bilingual ES/EN.
 
 ---
 
@@ -24,15 +24,15 @@ Built from 11 years of bar management at Michelin-level groups. Three questions,
 
 ```
 TypeScript (strict)  ·  React 19        ·  React Router v8   ·  TanStack Table v8
-GraphQL / TheGraph   ·  Firebase Auth   ·  Recharts
-Tailwind CSS         ·  Vitest          ·  Vite 7
+GraphQL / TheGraph   ·  Firebase Auth   ·  Recharts           ·  i18next
+Tailwind CSS         ·  Vitest          ·  Vite 7             ·  ESLint / Prettier
 ```
 
 ---
 
 ### Available
 
-Remote frontend contractor. US startups preferred. Async-first.
-CET/UTC+2 — substantial overlap with US East Coast.
+Open to remote contractor roles (US/EU) and in-house positions in Spain (remote or hybrid Madrid/Valencia/Málaga/Almería). 
+Async-first. CET/UTC+2 (Spain).
 
 → [linkedin.com/in/dalonsodev](https://linkedin.com/in/dalonsodev) · [dalon.so](https://dalon.so)
